@@ -1,0 +1,29 @@
+[theme]
+base = "dark"
+primaryColor = "#62E3C2"
+backgroundColor = "#0B0E16"
+secondaryBackgroundColor = "#151A26"
+textColor = "#EEF2FA"
+font = "sans serif"
+baseRadius = "0.75rem"
+
+[theme.sidebar]
+backgroundColor = "#10141F"
+secondaryBackgroundColor = "#1B2231"
+
+[server]
+maxUploadSize = 10
+headless = true
+enableXsrfProtection = true
+enableCORS = true
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+[runner]
+fastReruns = false
+
+[client]
+showErrorDetails = "none"
+toolbarMode = "minimal"
